@@ -1,0 +1,47 @@
+{
+ "towing_rows": 64734,
+ "towing_quality": {
+  "exact": 64420,
+  "none": 161,
+  "approx_main_lot": 104,
+  "dong_only": 49
+ },
+ "towing_used_exact": 64420,
+ "unique_coords_exact": 17858,
+ "parking_total": 329,
+ "parking_used": 329,
+ "parking_pending": {},
+ "main": {
+  "hotspots": 1373,
+  "blind": 1177,
+  "blind_pct": 85.7,
+  "mean_dist": 713.2,
+  "median_dist": 537.6,
+  "tow_in_hotspots": 35118,
+  "tow_in_blind": 29049,
+  "tow_blind_pct": 82.7
+ },
+ "with_approx": {
+  "hotspots": 1377,
+  "blind": 1179,
+  "blind_pct": 85.6,
+  "mean_dist": 712.6,
+  "median_dist": 537.6,
+  "tow_in_hotspots": 35220,
+  "tow_in_blind": 29107,
+  "tow_blind_pct": 82.6
+ },
+ "new_site_coverage_pct": {
+  "10": 17.4,
+  "30": 30.2,
+  "50": 39.5,
+  "100": 55.1
+ },
+ "naive_topN_coverage_pct": {
+  "10": 13.0,
+  "30": 24.3,
+  "50": 31.6,
+  "100": 44.5
+ },
+ "noise_rows": 29302
+}
